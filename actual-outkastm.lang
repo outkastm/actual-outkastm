@@ -1,0 +1,181 @@
+[en-us]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Local-first, privacy-focused personal finance and envelope budgeting app with multi-device encrypted sync, rules, schedules, and SQLite storage."
+release_note = "Bundles Actual v26.12.0 from official Docker Hub image"
+important = "1. Runs as Docker container actual-outkastm on port 3275 (UID/GID 1000:1000)<br/>2. Persistent data is stored under the app's DockerAppData folder (/data)<br/>3. This app must be placed behind an HTTPS reverse proxy, as it can only be accessed over HTTPS (set your server password on first launch)"
+
+[de-de]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Datenschutzorientierte Local-First-App für persönliche Finanzen und Umschlagbudgetierung mit verschlüsselter Synchronisierung, Regeln, Zeitplänen und SQLite-Speicher."
+release_note = "Enthält Actual v26.12.0 vom offiziellen Docker-Hub-Image"
+important = "1. Läuft als Docker-Container actual-outkastm auf Port 3275 (UID/GID 1000:1000)<br/>2. Dauerhafte Daten werden im DockerAppData-Ordner der App (/data) gespeichert<br/>3. Diese App muss hinter einem HTTPS-Reverse-Proxy betrieben werden, da sie nur über HTTPS zugänglich ist (legen Sie beim ersten Start Ihr Serverpasswort fest)"
+
+[es-es]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Aplicación local-first de finanzas personales y presupuesto por sobres enfocada en la privacidad, con sincronización cifrada multidispositivo, reglas, programaciones y almacenamiento SQLite."
+release_note = "Incluye Actual v26.12.0 desde la imagen oficial de Docker Hub"
+important = "1. Se ejecuta como contenedor Docker actual-outkastm en el puerto 3275 (UID/GID 1000:1000)<br/>2. Los datos persistentes se guardan en la carpeta DockerAppData de la app (/data)<br/>3. Esta aplicación debe colocarse detrás de un proxy inverso HTTPS, ya que solo se puede acceder a ella mediante HTTPS (configure la contraseña del servidor en el primer inicio)"
+
+[fr-fr]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Application local-first de finances personnelles et de budget par enveloppes axée sur la confidentialité, avec synchronisation chiffrée multi-appareils, règles, échéances et stockage SQLite."
+release_note = "Intègre Actual v26.12.0 depuis l'image officielle Docker Hub"
+important = "1. S'exécute dans le conteneur Docker actual-outkastm sur le port 3275 (UID/GID 1000:1000)<br/>2. Les données persistantes sont stockées dans le dossier DockerAppData de l'app (/data)<br/>3. Cette application doit être placée derrière un proxy inverse HTTPS, car elle n'est accessible qu'en HTTPS (définissez le mot de passe du serveur au premier lancement)"
+
+[hu-hu]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Adatvédelemre épülő, helyi tárolású személyes pénzügyi és borítékos költségvetés-kezelő alkalmazás titkosított szinkronizálással, szabályokkal, ütemezésekkel és SQLite tárolással."
+release_note = "A hivatalos Docker Hub képfájlból származó Actual v26.12.0 verziót tartalmazza"
+important = "1. Az actual-outkastm Docker-konténerként fut a 3275-ös porton (UID/GID 1000:1000)<br/>2. Az állandó adatok az alkalmazás DockerAppData mappájában (/data) tárolódnak<br/>3. Az alkalmazást HTTPS fordított proxy mögé kell helyezni, mivel kizárólag HTTPS-en keresztül érhető el (első indításkor állítsa be a szerver jelszavát)"
+
+[it-it]
+name = "Actual"
+auth = "Actual Budget"
+descript = "App local-first per finanze personali e budgeting a buste orientata alla privacy, con sincronizzazione crittografata multi-dispositivo, regole, pianificazioni e archiviazione SQLite."
+release_note = "Include Actual v26.12.0 dall'immagine ufficiale Docker Hub"
+important = "1. Viene eseguito come container Docker actual-outkastm sulla porta 3275 (UID/GID 1000:1000)<br/>2. I dati persistenti vengono salvati nella cartella DockerAppData dell'app (/data)<br/>3. Questa app deve essere posizionata dietro un reverse proxy HTTPS, poiché è accessibile solo tramite HTTPS (imposta la password del server al primo avvio)"
+
+[ja-jp]
+name = "Actual"
+auth = "Actual Budget"
+descript = "マルチデバイス暗号化同期、ルール、スケジュール管理、SQLiteストレージを備えた、プライバシー重視のローカルファースト個人財務・封筒予算管理アプリです。"
+release_note = "公式Docker HubイメージのActual v26.12.0を同梱"
+important = "1. Dockerコンテナ actual-outkastm としてポート3275（UID/GID 1000:1000）で動作します<br/>2. 永続データはアプリのDockerAppDataフォルダー（/data）に保存されます<br/>3. このアプリはHTTPS経由でのみアクセス可能なため、HTTPSリバースプロキシの背後に配置する必要があります（初回起動時にサーバーパスワードを設定してください）"
+
+[ko-kr]
+name = "Actual"
+auth = "Actual Budget"
+descript = "멀티 기기 암호화 동기화, 자동 규칙, 일정 관리 및 SQLite 저장소를 제공하는 프라이버시 중심의 로컬 퍼스트 개인 재무 및 봉투 예산 관리 앱입니다."
+release_note = "공식 Docker Hub 이미지의 Actual v26.12.0 포함"
+important = "1. 포트 3275(UID/GID 1000:1000)에서 actual-outkastm Docker 컨테이너로 실행됩니다<br/>2. 영구 데이터는 앱의 DockerAppData 폴더(/data)에 저장됩니다<br/>3. 이 앱은 HTTPS로만 접속할 수 있으므로 반드시 HTTPS 리버스 프록시 뒤에 배치해야 합니다(첫 실행 시 서버 비밀번호를 설정하세요)"
+
+[pl-pl]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Skupiona na prywatności aplikacja local-first do finansów osobistych i budżetowania kopertowego z szyfrowaną synchronizacją, regułami, harmonogramami i bazą SQLite."
+release_note = "Zawiera Actual v26.12.0 z oficjalnego obrazu Docker Hub"
+important = "1. Działa jako kontener Docker actual-outkastm na porcie 3275 (UID/GID 1000:1000)<br/>2. Trwałe dane są przechowywane w folderze DockerAppData aplikacji (/data)<br/>3. Aplikację należy umieścić za odwrotnym proxy HTTPS, ponieważ można uzyskać do niej dostęp wyłącznie przez HTTPS (przy pierwszym uruchomieniu ustaw hasło serwera)"
+
+[pt-pt]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Aplicação local-first de finanças pessoais e orçamento por envelopes focada na privacidade, com sincronização encriptada multidispositivo, regras, agendamentos e armazenamento SQLite."
+release_note = "Inclui Actual v26.12.0 a partir da imagem oficial do Docker Hub"
+important = "1. Executa como contentor Docker actual-outkastm na porta 3275 (UID/GID 1000:1000)<br/>2. Os dados persistentes são guardados na pasta DockerAppData da aplicação (/data)<br/>3. Esta aplicação deve ser colocada atrás de um proxy inverso HTTPS, pois só pode ser acedida através de HTTPS (defina a palavra-passe do servidor no primeiro arranque)"
+
+[ru-ru]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Ориентированное на конфиденциальность local-first приложение для личных финансов и конвертного бюджетирования с зашифрованной синхронизацией, правилами, расписаниями и базой SQLite."
+release_note = "Включает Actual v26.12.0 из официального образа Docker Hub"
+important = "1. Работает как Docker-контейнер actual-outkastm на порту 3275 (UID/GID 1000:1000)<br/>2. Постоянные данные хранятся в папке DockerAppData приложения (/data)<br/>3. Это приложение должно работать за обратным прокси HTTPS, так как доступ к нему возможен только по HTTPS (задайте пароль сервера при первом запуске)"
+
+[tr-tr]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Çoklu cihaz şifreli senkronizasyon, kurallar, zamanlanmış işlemler ve SQLite depolaması sunan gizlilik odaklı, yerel öncelikli kişisel finans ve zarf bütçeleme uygulaması."
+release_note = "Resmi Docker Hub imajından Actual v26.12.0 sürümünü içerir"
+important = "1. 3275 numaralı bağlantı noktasında actual-outkastm Docker kapsayıcısı olarak çalışır (UID/GID 1000:1000)<br/>2. Kalıcı veriler uygulamanın DockerAppData klasöründe (/data) saklanır<br/>3. Bu uygulama yalnızca HTTPS üzerinden erişilebildiği için bir HTTPS ters vekil (reverse proxy) arkasına yerleştirilmelidir (ilk açılışta sunucu parolanızı belirleyin)"
+
+[zh-cn]
+name = "Actual"
+auth = "Actual Budget"
+descript = "注重隐私的本地优先个人财务与信封预算管理应用，支持多设备端到端加密同步、自动规则、计划交易及本地 SQLite 存储。"
+release_note = "打包自官方 Docker Hub 镜像 Actual v26.12.0"
+important = "1. 作为 Docker 容器 actual-outkastm 运行在 3275 端口（UID/GID 1000:1000）<br/>2. 持久化数据保存在应用的 DockerAppData 目录中（/data）<br/>3. 本应用仅支持通过 HTTPS 访问，必须配置在 HTTPS 反向代理之后使用（首次启动请设置服务器密码）"
+
+[zh-hk]
+name = "Actual"
+auth = "Actual Budget"
+descript = "重視私隱的本地優先個人財務與信封預算管理應用程式，支援多裝置端對端加密同步、規則、排程及本地 SQLite 儲存。"
+release_note = "封裝自官方 Docker Hub 映像 Actual v26.12.0"
+important = "1. 作為 Docker 容器 actual-outkastm 運行於 3275 埠（UID/GID 1000:1000）<br/>2. 持久化資料儲存在應用程式的 DockerAppData 資料夾中（/data）<br/>3. 本應用程式僅支援透過 HTTPS 存取，必須放置於 HTTPS 反向代理之後使用（首次啟動請設定伺服器密碼）"
+
+[cs-cz]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Local-first aplikace pro osobní finance a obálkové rozpočtování zaměřená na soukromí se šifrovanou synchronizací napříč zařízeními, pravidly, plány a úložištěm SQLite."
+release_note = "Obsahuje Actual v26.12.0 z oficiálního obrazu Docker Hub"
+important = "1. Běží jako Docker kontejner actual-outkastm na portu 3275 (UID/GID 1000:1000)<br/>2. Trvalá data jsou uložena ve složce DockerAppData aplikace (/data)<br/>3. Tuto aplikaci je nutné umístit za HTTPS reverzní proxy, protože je dostupná pouze přes HTTPS (při prvním spuštění nastavte heslo serveru)"
+
+[da-dk]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Privatlivsfokuseret local-first app til privatøkonomi og kuvertbudgettering med krypteret synkronisering på tværs af enheder, regler, tidsplaner og SQLite-lagring."
+release_note = "Indeholder Actual v26.12.0 fra det officielle Docker Hub-image"
+important = "1. Kører som Docker-containeren actual-outkastm på port 3275 (UID/GID 1000:1000)<br/>2. Vedvarende data gemmes i appens DockerAppData-mappe (/data)<br/>3. Denne app skal placeres bag en HTTPS reverse proxy, da den kun kan tilgås via HTTPS (indstil serveradgangskoden ved første opstart)"
+
+[nl-nl]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Privacygerichte local-first app voor persoonlijke financiën en envelopbudgettering met versleutelde synchronisatie tussen apparaten, regels, planningen en SQLite-opslag."
+release_note = "Bevat Actual v26.12.0 van de officiële Docker Hub-image"
+important = "1. Draait als Docker-container actual-outkastm op poort 3275 (UID/GID 1000:1000)<br/>2. Persistente gegevens worden opgeslagen in de DockerAppData-map van de app (/data)<br/>3. Deze app moet achter een HTTPS reverse proxy worden geplaatst, omdat deze alleen via HTTPS toegankelijk is (stel bij de eerste start uw serverwachtwoord in)"
+
+[nb-no]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Personvernfokusert local-first app for privatøkonomi og konvoluttbudsjettering med kryptert synkronisering mellom enheter, regler, tidsplaner og SQLite-lagring."
+release_note = "Inkluderer Actual v26.12.0 fra offisielt Docker Hub-image"
+important = "1. Kjører som Docker-beholderen actual-outkastm på port 3275 (UID/GID 1000:1000)<br/>2. Vedvarende data lagres i appens DockerAppData-mappe (/data)<br/>3. Denne appen må plasseres bak en HTTPS omvendt proxy, ettersom den kun kan nås via HTTPS (angi serverpassordet ved første oppstart)"
+
+[sv-se]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Integritetsfokuserad local-first-app för privatekonomi och kuvertbudgetering med krypterad synkronisering mellan enheter, regler, scheman och SQLite-lagring."
+release_note = "Innehåller Actual v26.12.0 från den officiella Docker Hub-avbildningen"
+important = "1. Körs som Docker-containern actual-outkastm på port 3275 (UID/GID 1000:1000)<br/>2. Beständiga data lagras i appens DockerAppData-mapp (/data)<br/>3. Denna app måste placeras bakom en HTTPS omvänd proxy, eftersom den endast kan nås via HTTPS (ange serverlösenordet vid första starten)"
+
+[el-gr]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Εφαρμογή προσωπικών οικονομικών και προϋπολογισμού με φακέλους, εστιασμένη στο απόρρητο, με κρυπτογραφημένο συγχρονισμό πολλαπλών συσκευών, κανόνες, προγραμματισμό και αποθήκευση SQLite."
+release_note = "Περιλαμβάνει το Actual v26.12.0 από την επίσημη εικόνα του Docker Hub"
+important = "1. Εκτελείται ως κοντέινερ Docker actual-outkastm στη θύρα 3275 (UID/GID 1000:1000)<br/>2. Τα μόνιμα δεδομένα αποθηκεύονται στον φάκελο DockerAppData της εφαρμογής (/data)<br/>3. Αυτή η εφαρμογή πρέπει να τοποθετηθεί πίσω από έναν HTTPS reverse proxy, καθώς είναι προσβάσιμη μόνο μέσω HTTPS (ορίστε τον κωδικό διακομιστή στην πρώτη εκκίνηση)"
+
+[ro-ro]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Aplicație local-first de finanțe personale și bugetare pe plicuri axată pe confidențialitate, cu sincronizare criptată pe mai multe dispozitive, reguli, programări și stocare SQLite."
+release_note = "Include Actual v26.12.0 din imaginea oficială Docker Hub"
+important = "1. Rulează ca container Docker actual-outkastm pe portul 3275 (UID/GID 1000:1000)<br/>2. Datele persistente sunt stocate în folderul DockerAppData al aplicației (/data)<br/>3. Această aplicație trebuie plasată în spatele unui reverse proxy HTTPS, deoarece poate fi accesată doar prin HTTPS (setați parola serverului la prima pornire)"
+
+[th-th]
+name = "Actual"
+auth = "Actual Budget"
+descript = "แอปการเงินส่วนบุคคลและจัดงบประมาณแบบซองที่เน้นความเป็นส่วนตัวแบบ local-first พร้อมการซิงก์เข้ารหัสหลายอุปกรณ์ กฎอัตโนมัติ รายการตามกำหนด และฐานข้อมูล SQLite"
+release_note = "รวม Actual v26.12.0 จากอิมเมจ Docker Hub อย่างเป็นทางการ"
+important = "1. ทำงานเป็นคอนเทนเนอร์ Docker actual-outkastm บนพอร์ต 3275 (UID/GID 1000:1000)<br/>2. ข้อมูลถาวรถูกจัดเก็บไว้ในโฟลเดอร์ DockerAppData ของแอป (/data)<br/>3. แอปนี้ต้องใช้งานผ่าน HTTPS reverse proxy เนื่องจากสามารถเข้าถึงได้ผ่าน HTTPS เท่านั้น (ตั้งรหัสผ่านเซิร์ฟเวอร์เมื่อเปิดใช้งานครั้งแรก)"
+
+[vi-vn]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Ứng dụng tài chính cá nhân và lập ngân sách phong bì ưu tiên cục bộ, chú trọng quyền riêng tư với đồng bộ mã hóa đa thiết bị, quy tắc tự động, lịch trình và lưu trữ SQLite."
+release_note = "Đóng gói Actual v26.12.0 từ image Docker Hub chính thức"
+important = "1. Chạy dưới dạng container Docker actual-outkastm trên cổng 3275 (UID/GID 1000:1000)<br/>2. Dữ liệu bền vững được lưu trong thư mục DockerAppData của ứng dụng (/data)<br/>3. Ứng dụng này phải được đặt phía sau một reverse proxy HTTPS vì chỉ có thể truy cập qua HTTPS (đặt mật khẩu máy chủ trong lần khởi chạy đầu tiên)"
+
+[id-id]
+name = "Actual"
+auth = "Actual Budget"
+descript = "Aplikasi keuangan pribadi dan penganggaran amplop local-first yang berfokus pada privasi dengan sinkronisasi terenkripsi multiperangkat, aturan, jadwal, dan penyimpanan SQLite."
+release_note = "Menyertakan Actual v26.12.0 dari image resmi Docker Hub"
+important = "1. Berjalan sebagai kontainer Docker actual-outkastm pada port 3275 (UID/GID 1000:1000)<br/>2. Data persisten disimpan di folder DockerAppData aplikasi (/data)<br/>3. Aplikasi ini harus ditempatkan di belakang reverse proxy HTTPS karena hanya dapat diakses melalui HTTPS (atur kata sandi server saat pertama kali dijalankan)"
+
+[ar-sa]
+name = "Actual"
+auth = "Actual Budget"
+descript = "تطبيق محلي أولاً يركز على الخصوصية لإدارة الشؤون المالية الشخصية وميزانية الأظرف مع مزامنة مشفرة متعددة الأجهزة وقواعد وجداول زمنية وتخزين SQLite."
+release_note = "يتضمن Actual v26.12.0 من صورة Docker Hub الرسمية"
+important = "1. يعمل كحاوية Docker باسم actual-outkastm على المنفذ 3275 (UID/GID 1000:1000)<br/>2. يتم حفظ البيانات الدائمة في مجلد DockerAppData الخاص بالتطبيق (/data)<br/>3. يجب وضع هذا التطبيق خلف وكيل عكسي HTTPS لأنه لا يمكن الوصول إليه إلا عبر HTTPS (عيّن كلمة مرور الخادم عند التشغيل الأول)"
+
+[he-il]
+name = "Actual"
+auth = "Actual Budget"
+descript = "אפליקציית ניהול כספים אישיים ותקצוב מעטפות ממוקדת פרטיות בגישת local-first עם סנכרון מוצפן בין מכשירים, כללים, לוחות זמנים ואחסון SQLite."
+release_note = "כולל את Actual v26.12.0 מתמונת ה-Docker Hub הרשמית"
+important = "1. פועל כמכולת Docker בשם actual-outkastm בפורט 3275 (UID/GID 1000:1000)<br/>2. נתונים קבועים נשמרים בתיקיית DockerAppData של האפליקציה (/data)<br/>3. יש להציב אפליקציה זו מאחורי פרוקסי הפוך HTTPS מכיוון שניתן לגשת אליה רק דרך HTTPS (הגדר את סיסמת השרת בהפעלה הראשונה)"
